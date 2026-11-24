@@ -1,0 +1,6 @@
+raw_id,age_at_stroke,wab_days,lesion_volume,froi_lesion_load,wab_aq,wab_type,sex
+sub-M2016,55,5378,367778,60570,30.9,Broca,M
+sub-M2082,53,772,8265,0,91.1,Anomic,M
+sub-M2208,50,446,14449,0,51.1,Conduction,F
+sub-M2221,59,701,124302,41932,83.4,Conduction,F
+sub-M2298,51,754,183848,41493,25.2,Broca,M
