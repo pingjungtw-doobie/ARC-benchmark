@@ -32,7 +32,6 @@ caches them in `results/_efficiency_cache_N135.csv`, which the later scripts rea
 | Fig. 3 – cross-modality correlations of language-network efficiency | `run_final135_heatmaps.py` | `language_efficiency_correlation_heatmap.png`, `efficiency_correlation_*`, `rsa_*`, `efficiency_wabaq_*` |
 | Table 2 – bivariate efficiency → WAB-AQ regressions (global & language) | `run_final135_beta_tables.py` | `analysis2_beta_table.csv/.xlsx` |
 | Table 3 – LQT vs other modalities (Williams' t, Zou CI, bootstrap, Vuong) | `run_final135_lqt_superiority.py` | `analysis5_lqt_superiority*.csv/.xlsx` |
-| Fig. 4 – language efficiency vs WAB-AQ scatter plots | `run_final135_fig_language_only.py` | `analysis2_language_only_regression.png/.pdf` |
 | Table 4 – combined global + language efficiency model | `run_final135_combined_eff.py` | `analysis2c_combined_efficiency.csv/.xlsx` |
 | Table 5 – hierarchical regression over lesion controls | `run_final135_beta_tables.py` (from `run_final135_regressions.py` models) | `analysis3_beta_table.csv/.xlsx`, `analysis3_hierarchical.*` |
 | Table 6 – covariate-adjusted models (age, post-stroke interval, fROI lesion) | `run_final135_regressions.py` | `analysis4_covariate_models.csv/.xlsx`, `analysis4_full_model_summaries.txt`, `analysis4_covariate_regression.png` |
